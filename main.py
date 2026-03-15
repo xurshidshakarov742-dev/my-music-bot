@@ -5,7 +5,7 @@ from aiogram.types import Message, FSInputFile, InlineKeyboardMarkup, InlineKeyb
 from aiogram.filters import Command
 import yt_dlp
 
-TOKEN = "8749086614:AAF8Q8V9k48IfZ-xXzPnx9-w4nfQl87R6Rc"
+TOKEN = "8749086614:AAGC8OH_waalsLBQuddRXc96mhhdOnoNXRo"
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
